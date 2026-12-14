@@ -1,3 +1,3 @@
-# xiaoluzhou.github.io
+# Xiaolu Zhou
 
 Academic website of Xiaolu Zhou.
